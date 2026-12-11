@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | College Administration System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="login-page">
+    <section class="login-hero">
+      <div class="brand-lockup">
+        <div class="brand-crest" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+          </svg>
+        </div>
+        <div>
+          <h1>Westbridge College</h1>
+          <span>Administration &amp; Academic Portal</span>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <h2>Unified Campus Administration</h2>
+        <p>
+          Manage student records, faculty directories, departmental statistics, and academic profiles from one role-secured portal.
+        </p>
+        <div class="hero-highlights">
+          <div class="hero-highlight">
+            <strong>Administrators:</strong> Complete management over students, faculty, and analytics.
+          </div>
+          <div class="hero-highlight">
+            <strong>Faculty Members:</strong> Student directory search, department filtering, and profile management.
+          </div>
+          <div class="hero-highlight">
+            <strong>Students:</strong> Academic records overview, personal profile updates, and faculty directory.
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-footer">
+        College Administration System &bull; Secure Role-Based Access
+      </div>
+    </section>
+
+    <section class="login-panel">
+      <div class="login-card">
+        <div class="login-card-header">
+          <h2>Sign In</h2>
+          <p>Enter your institutional email and password to access your dashboard.</p>
+        </div>
+
+        <div id="loginAlert" class="alert alert-error hidden" role="alert"></div>
+
+        <form id="loginForm" novalidate>
+          <div class="form-group">
+            <label for="loginEmail">Institutional Email</label>
+            <input
+              type="email"
+              id="loginEmail"
+              name="email"
+              class="form-control"
+              placeholder="name@college.edu"
+              autocomplete="email"
+              required
+            />
+            <span id="emailError" class="field-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <div class="password-field">
+              <input
+                type="password"
+                id="loginPassword"
+                name="password"
+                class="form-control"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+              />
+              <button type="button" id="togglePasswordBtn" class="password-toggle" aria-label="Show password">
+                Show
+              </button>
+            </div>
+            <span id="passwordError" class="field-error"></span>
+          </div>
+
+          <button type="submit" id="loginSubmitBtn" class="btn btn-primary btn-block">
+            <span id="loginBtnSpinner" class="spinner hidden" aria-hidden="true"></span>
+            <span id="loginBtnText">Sign In</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

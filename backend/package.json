@@ -1,0 +1,35 @@
+{
+  "name": "college-administration-backend",
+  "version": "1.0.0",
+  "description": "College Administration System backend built with pure Node.js HTTP module, MongoDB, and Mongoose",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node seed/adminSeed.js",
+    "test": "node tests/api.test.js",
+    "reset": "node resetDatabase.js"
+  },
+  "keywords": [
+    "college-administration",
+    "nodejs",
+    "http",
+    "mongodb",
+    "mongoose",
+    "jwt"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.6.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.24.13"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "author": ""
+}
